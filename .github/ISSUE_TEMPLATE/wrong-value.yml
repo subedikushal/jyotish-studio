@@ -1,0 +1,36 @@
+name: Wrong calculated value
+description: A position, period, table or date that differs from what a text, a hand calculation or another program gives.
+labels: [calculation]
+body:
+  - type: textarea
+    id: birth
+    attributes:
+      label: Birth data
+      description: Date (and calendar, A.D. or B.S.), time, place with coordinates, and time zone. Use a test chart or a public figure rather than a private person's birth data.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in Jyotish Studio
+      description: The view and tab, or the MCP tool and its arguments.
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Value given and value expected
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source of the expected value
+      description: The text (with chapter and verse), the hand calculation, or the program and its options.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options changed from the defaults
+      description: Ayanamsa, nodes, divisional-chart variants, dasha year, and so on. Leave empty if none.

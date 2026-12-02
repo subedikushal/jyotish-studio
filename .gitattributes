@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+public/atlas*.json linguist-generated
+tools/data/** linguist-vendored
+package-lock.json linguist-generated

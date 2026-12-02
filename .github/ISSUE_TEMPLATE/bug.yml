@@ -1,0 +1,23 @@
+name: Bug in the site or the MCP server
+description: Something that breaks, looks wrong, or fails to connect.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Browser and device, or MCP client
+      description: For example "Firefox 140 on a phone" or "Claude Code 3.1".
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Interface language
+      options: [English, Nepali]

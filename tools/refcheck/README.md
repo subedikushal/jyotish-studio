@@ -1,0 +1,9 @@
+# Comparison with the reference program
+
+This directory compares the engine with text copied out of the running reference program (Jagannatha Hora 8.0, whose default options the engine follows). It is not part of `npm test`; the numbers that matter most are also held by `tests/reference.test.ts`, which runs without the program.
+
+The captures are not part of the repository: they are the program's own output, made by running it and copying its tables as text. Put them in `tools/refcheck/captures/out` (ignored by git) or point `JH_REF` at the directory that holds `out/`. Each chart has a directory of its own (`chart@variant` for a run with other options) holding `jhd.txt` (the birth data in the `.jhd` layout), `ini.txt` for a variant (the options, which the check gives the engine too) and one text file per table.
+
+Run it with `JH_REF=/path/to/captures npx vitest run --config tools/refcheck/vitest.config.ts tools/refcheck/refcheck.check.ts`. It writes `$JH_REF/out/report.txt`. Each line names a chart and a table and says `same`, `same but for what is meant` (the engine departs from the program on purpose there; the reason follows) or `DIFF` with the values. `JH_ONLY=slug,slug` limits the charts. After changing any rule, the last line of the report must say 0 tables differing.
+
+Files: `lib.ts` (reading tables, `pinned`: the engine's chart with the program's own longitudes put in, so that rules are compared without the few arcseconds between the two ephemerides), `refcheck.check.ts` (longitudes, divisional charts, arudhas), `basics.ts` (sahamas, taras, combustion, war, special degrees, aspects, houses, KP), `keyinfo.ts` (panchanga panel), `strengths.ts` (shadbala part by part, bhava bala, vimsopaka, vaiseshikamsa, avasthas, Tajaka strengths, yogas), `dasas.ts` (all dasas with sub-periods), `tajaka.ts` and `pravesha.ts` (annual charts), `transits.ts`, `matching.ts` and `panchanga.ts`.

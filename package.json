@@ -1,0 +1,66 @@
+{
+  "name": "jyotish-studio",
+  "version": "1.0.0",
+  "description": "Open-source kundali and Vedic astrology workbench for astrologers, with an MCP server that connects the calculations to AI agents",
+  "private": true,
+  "license": "MIT",
+  "author": "Kushal Subedi (https://ksubedi.com.np)",
+  "homepage": "https://github.com/subedikushal/jyotish-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/subedikushal/jyotish-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/subedikushal/jyotish-studio/issues"
+  },
+  "keywords": [
+    "jyotish",
+    "vedic-astrology",
+    "kundali",
+    "astrology",
+    "panchanga",
+    "dasha",
+    "bikram-sambat",
+    "nepali",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0 <27"
+  },
+  "scripts": {
+    "postinstall": "node tools/mark-astronomy-esm.mjs",
+    "dev": "vite",
+    "build": "npm run typecheck && npm run check:mcp && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.mcp.json",
+    "check:mcp": "node tools/mcp-check.mjs",
+    "oracle": "python tools/gen_oracle.py",
+    "measure": "node --experimental-strip-types tests/measure-astro.mts",
+    "lint": "oxlint --deny-warnings src api tests tools",
+    "check": "npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.3.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/noto-serif-devanagari": "5.3.0",
+    "@modelcontextprotocol/server": "2.4.0",
+    "astronomy-engine": "2.1.19",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "oxlint": "1.94.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  }
+}

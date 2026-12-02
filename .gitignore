@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules
+dist
+.mcp-check
+coverage
+
+# GeoNames downloads (large; see tools/build-atlas.mjs). The Bikram Sambat sources are small and kept.
+tools/data/*
+!tools/data/bs
+
+# Captures of the reference program for tools/refcheck (not redistributable)
+tools/refcheck/captures
+
+# Local environment, deployment links and editor state
+.env
+.env.*
+.vercel
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.log
+
+# Personal agent notes kept beside the shared AGENTS.md
+CLAUDE.local.md
+AGENTS.local.md

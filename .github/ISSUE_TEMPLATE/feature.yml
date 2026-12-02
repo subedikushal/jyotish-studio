@@ -1,0 +1,15 @@
+name: Feature request
+description: A calculation, chart, table or MCP tool you would like added.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you would like
+      description: Name the rule or table and the text it comes from. Jyotish Studio states facts and leaves interpretation to the astrologer, so requests for written readings or predictions will be declined.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How you would use it
