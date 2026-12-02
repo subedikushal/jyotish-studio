@@ -16,5 +16,6 @@ export default defineConfig({
   base: "./",
   build: { target: "es2022", chunkSizeWarningLimit: 1500 },
   preview: { headers: securityHeaders },
-  test: { environment: "node", include: ["tests/**/*.test.ts"] },
+  // The invariant tests run every calculation over twelve charts; a shared CI machine can take several times longer than a desktop.
+  test: { environment: "node", include: ["tests/**/*.test.ts"], testTimeout: 60_000 },
 });
