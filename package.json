@@ -43,24 +43,24 @@
     "check": "npm run lint && npm test && npm run build"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "5.3.0",
-    "@fontsource-variable/inter": "5.3.0",
-    "@fontsource-variable/noto-serif-devanagari": "5.3.0",
-    "@modelcontextprotocol/server": "2.4.0",
+    "@fontsource-variable/fraunces": "5.3.1",
+    "@fontsource-variable/inter": "5.3.1",
+    "@fontsource-variable/noto-serif-devanagari": "5.3.1",
+    "@modelcontextprotocol/server": "2.5.0",
     "astronomy-engine": "2.1.19",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/client": "2.5.0",
     "@types/node": "22.20.7",
-    "@types/react": "19.3.1",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.0",
-    "oxlint": "1.95.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "oxlint": "1.97.0",
     "typescript": "7.0.2",
-    "vite": "8.3.8",
-    "vitest": "5.1.1"
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
   }
 }
